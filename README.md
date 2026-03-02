@@ -71,7 +71,7 @@ FastAPI backend with:
 
 Single-page app with zero Python rendering dependencies:
 
-- **Zara-inspired design** — Ultra-thin Inter typography, monochrome palette, generous whitespace
+- **Minimal design** — Ultra-thin Inter typography, monochrome palette, generous whitespace
 - **6 metric cards** — Latency, misses, total accesses, speedup factor with staggered entry animations
 - **Stacked bar chart** — Hits vs misses comparison (Chart.js)
 - **Donut chart** — Tiled hit rate visualization with centered percentage
@@ -84,7 +84,7 @@ Single-page app with zero Python rendering dependencies:
 </p>
 
 <p align="center">
-  <em>Idle state — Zara-inspired minimal interface with configuration sidebar</em>
+  <em>Idle state — Minimal interface with configuration sidebar</em>
 </p>
 
 <p align="center">
