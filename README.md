@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/video.gif" alt="MatrixLens Demo" width="700">
+  <img src="assets/optimizado.gif" alt="MatrixLens Demo" width="700">
 </p>
 
 ---
