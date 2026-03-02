@@ -1,0 +1,41 @@
+# C Build Artifacts  
+build/
+bin/
+*.o
+*.a
+*.so
+
+# Python 
+__pycache__/
+*.py[oc]
+*.pyo
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# uv  
+uv.lock
+
+# IDE & Editors 
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary & Demo Files 
+*.mp4
+docs/
+/tmp/
+
+# Environment Variables 
+.env
+.env.local
+.env.*
